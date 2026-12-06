@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حاسبة مجموع ونسبة الثانوية العامة 2026</title><meta name="description" content="احسب نسبتك المئوية في الثانوية العامة (نظام 320 و410) وكام درجة محتاج لنسبة معينة.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a class="brand" href="index.html">حاسبة الثانوية العامة</a><nav><a href="index.html">حاسبة النسبة</a><a href="about.html">عن الموقع</a><a href="privacy.html">الخصوصية</a><a href="contact.html">تواصل</a></nav></header>
+<main><h1>حاسبة مجموع ونسبة الثانوية العامة</h1>
+<p>اكتب مجموعك واعرف نسبتك المئوية، وكمان اعرف تحتاج كام درجة عشان توصل لنسبة معينة.</p>
+<div class="card">
+<label>النظام</label><select id="sys"><option value="320">النظام الحديث (المجموع الكلي 320)</option><option value="410">النظام القديم (المجموع الكلي 410)</option></select>
+<label>مجموعك</label><input id="tot" type="number" min="0" step="0.5" value="290">
+<button id="go" type="button">احسب النسبة</button>
+<div class="res" id="out"></div></div>
+<div class="card"><b>عايز نسبة معينة؟</b>
+<label>النسبة المطلوبة (%)</label><input id="want" type="number" min="0" max="100" step="0.1" value="95">
+<button id="go2" type="button">كام درجة محتاج؟</button><div class="res" id="out2"></div></div>
+<div class="ad" data-ad-slot="1"><small>إعلان</small><!-- Adsterra ad code goes here after account approval (slot: 1) --></div>
+<h2>إزاي بتتحسب النسبة؟</h2>
+<p>النسبة المئوية = (مجموعك ÷ المجموع الكلي) × 100. المجموع الكلي في الثانوية العامة 2026 هو 320 درجة للنظام الحديث و410 للنظام القديم، والحد الأدنى للنجاح في النظام الحديث 160 درجة (50%) مع استيفاء شروط النجاح في كل مادة.</p>
+<p>مثال: 290 من 320 = 90.6%.</p>
+<h2>توزيع درجات النظام الحديث (علمي علوم)</h2>
+<table><tr><th>المادة</th><th>الدرجة</th></tr><tr><td>اللغة العربية</td><td>80</td></tr><tr><td>اللغة الأجنبية الأولى</td><td>60</td></tr><tr><td>الأحياء</td><td>60</td></tr><tr><td>الكيمياء</td><td>60</td></tr><tr><td>الفيزياء</td><td>60</td></tr><tr><td><b>المجموع</b></td><td><b>320</b></td></tr></table>
+<p class="note">المصدر: <a href="https://www.dostor.org/5650340">الدستور، 28 يوليو 2026</a>. توزيع الشعب الأخرى والنظام القديم راجعه من الإعلان الرسمي لوزارة التربية والتعليم. الحاسبة للتقدير ولا تحدد القبول بالكليات (تنسيق كل سنة مختلف). آخر مراجعة: 30 نوفمبر 2026.</p>
+<div class="ad" data-ad-slot="2"><small>إعلان</small><!-- Adsterra ad code goes here after account approval (slot: 2) --></div></main>
+<footer>حاسبة مجموع ونسبة الثانوية العامة. تقديرات للتوضيح.<br><a href="about.html">عن الموقع</a> · <a href="privacy.html">سياسة الخصوصية</a> · <a href="contact.html">تواصل معنا</a></footer>
+<script>
+const $=id=>document.getElementById(id);const f=n=>n.toLocaleString('en-US',{maximumFractionDigits:2});
+$('go').onclick=()=>{const m=+$('sys').value,t=+$('tot').value||0;const bad=t>m;
+$('out').innerHTML=bad?`<div><span>المجموع أكبر من ${m}</span><b>راجع الرقم</b></div>`:`<div><span>النسبة المئوية</span><b>${f(t/m*100)}%</b></div><div><span>المتبقي للنهاية العظمى</span><b>${f(m-t)} درجة</b></div>`};
+$('go2').onclick=()=>{const m=+$('sys').value,p=+$('want').value||0;$('out2').innerHTML=`<div><span>المجموع المطلوب</span><b>${f(Math.ceil(m*p/100*2)/2)} من ${m}</b></div>`};
+$('sys').onchange=()=>{$('go').click();$('go2').click()};$('go').click();$('go2').click();</script></body></html>
