@@ -1,19 +1,20 @@
 <!doctype html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<script>/* اللغة من الرابط: ?lang=en — بتتحدد قبل أي رندر */(function(){var l=null;try{l=new URLSearchParams(location.search).get('lang')}catch(e){}var e=l==='en';document.documentElement.lang=e?'en':'ar';document.documentElement.dir=e?'ltr':'rtl';})();</script>
 <title>تقدير — حاسبة مجموع ونسبة الثانوية العامة 2026</title><meta name="description" content="احسب نسبتك المئوية في الثانوية العامة (نظام 320 و410) وكام درجة محتاج لنسبة معينة.">
 <link rel="icon" href="brand/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="brand/favicon-16.png"><link rel="apple-touch-icon" href="brand/apple-touch-icon.png"><link rel="stylesheet" href="style.css"><link rel="canonical" href="https://qalabi.github.io/thanaweya-score/"><meta property="og:title" content="تقدير — حاسبة مجموع ونسبة الثانوية العامة 2026"><meta property="og:description" content="احسب نسبتك المئوية في الثانوية العامة (نظام 320 و410) وكام درجة محتاج لنسبة معينة."><meta property="og:url" content="https://qalabi.github.io/thanaweya-score/"><meta property="og:type" content="website"><meta property="og:locale" content="ar_AR"><meta property="og:site_name" content="تقدير"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "تقدير", "url": "https://qalabi.github.io/thanaweya-score/", "inLanguage": "ar", "description": "احسب نسبتك المئوية في الثانوية العامة (نظام 320 و410) وكام درجة محتاج لنسبة معينة.", "applicationCategory": "WebApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}}</script>
 </head><body>
-<header><div class="bar"><a class="brand" href="index.html"><img src="brand/mark-96.png" alt="" width="22" height="22">تقدير</a><nav><a href="index.html">حاسبة النسبة</a><a href="about.html">عن الموقع</a><a href="privacy.html">الخصوصية</a></nav></div></header>
+<header><div class="bar"><a class="brand" href="index.html"><img src="brand/mark-96.png" alt="" width="22" height="22">تقدير</a><nav><a href="index.html">حاسبة النسبة</a><a href="about.html">عن الموقع</a><a href="privacy.html">الخصوصية</a><a href="?lang=en" class="langsw">EN</a></nav></div></header>
 <main><h1>حاسبة مجموع ونسبة الثانوية العامة</h1>
 <p>اكتب مجموعك واعرف نسبتك المئوية، وكمان اعرف تحتاج كام درجة عشان توصل لنسبة معينة.</p>
 <div class="card">
-<label>النظام</label><select id="sys"><option value="320">النظام الحديث (المجموع الكلي 320)</option><option value="410">النظام القديم (المجموع الكلي 410)</option></select>
-<label>مجموعك</label><input id="tot" type="number" min="0" step="0.5" value="290">
+<label for="sys">النظام</label><select id="sys"><option value="320">النظام الحديث (المجموع الكلي 320)</option><option value="410">النظام القديم (المجموع الكلي 410)</option></select>
+<label for="tot">مجموعك</label><input id="tot" type="number" min="0" step="0.5" value="290">
 <button id="go" type="button">احسب النسبة</button>
-<div class="res" id="out"></div></div>
+<div class="res" id="out" aria-live="polite"></div></div>
 <div class="card"><b>عايز نسبة معينة؟</b>
-<label>النسبة المطلوبة (%)</label><input id="want" type="number" min="0" max="100" step="0.1" value="95">
-<button id="go2" type="button">كام درجة محتاج؟</button><div class="res" id="out2"></div></div>
+<label for="want">النسبة المطلوبة (%)</label><input id="want" type="number" min="0" max="100" step="0.1" value="95">
+<button id="go2" type="button">كام درجة محتاج؟</button><div class="res" id="out2" aria-live="polite"></div></div>
 <div class="ad" data-ad-slot="1"><small>إعلان</small><!-- Adsterra ad code goes here after account approval (slot: 1) --></div>
 <h2>إزاي بتتحسب النسبة؟</h2>
 <p>النسبة المئوية = (مجموعك ÷ المجموع الكلي) × 100. المجموع الكلي في الثانوية العامة 2026 هو 320 درجة للنظام الحديث و410 للنظام القديم، والحد الأدنى للنجاح في النظام الحديث 160 درجة (50%) مع استيفاء شروط النجاح في كل مادة.</p>
@@ -22,10 +23,71 @@
 <table><tr><th>المادة</th><th>الدرجة</th></tr><tr><td>اللغة العربية</td><td>80</td></tr><tr><td>اللغة الأجنبية الأولى</td><td>60</td></tr><tr><td>الأحياء</td><td>60</td></tr><tr><td>الكيمياء</td><td>60</td></tr><tr><td>الفيزياء</td><td>60</td></tr><tr><td><b>المجموع</b></td><td><b>320</b></td></tr></table>
 <p class="note">المصدر: <a href="https://www.dostor.org/5650340">الدستور، 28 يوليو 2026</a>. توزيع الشعب الأخرى والنظام القديم راجعه من الإعلان الرسمي لوزارة التربية والتعليم. الحاسبة للتقدير ولا تحدد القبول بالكليات (تنسيق كل سنة مختلف). آخر مراجعة: 30 نوفمبر 2026.</p>
 <div class="ad" data-ad-slot="2"><small>إعلان</small><!-- Adsterra ad code goes here after account approval (slot: 2) --></div></main>
-<footer>حاسبة مجموع ونسبة الثانوية العامة. تقديرات للتوضيح.<br><a href="about.html">عن الموقع</a> · <a href="privacy.html">سياسة الخصوصية</a> · </footer>
+<footer>حاسبة مجموع ونسبة الثانوية العامة. تقديرات للتوضيح.<br><a href="about.html">عن الموقع</a> · <a href="privacy.html">سياسة الخصوصية</a></footer>
 <script>
+/* نص عربي/إنجليزي حسب اللغة اللي في الرابط */
+var EN=document.documentElement.lang==='en';
+var T={
+  pct:      EN?'Percentage':'النسبة المئوية',
+  left:     EN?'Left to the maximum':'المتبقي للنهاية العظمى',
+  marks:    EN?'marks':'درجة',
+  tooBig:   EN?'Your total is above':'المجموع أكبر من',
+  checkIt:  EN?'check the number':'راجع الرقم',
+  need:     EN?'Total you need':'المجموع المطلوب',
+  of:       EN?'out of':'من',
+  gapShort: EN?'You are short by':'ناقصك',
+  gapOver:  EN?'That is above your total by':'ده أعلى من مجموعك بـ',
+  gapNone:  EN?'You already have it':'انت واصلها بالفعل',
+  gapNote:  EN?'compared with the total you entered':'مقارنة بالمجموع اللي كتبته',
+  gapNoTot: EN?'Enter your total above to see the gap.':'اكتب مجموعك فوق عشان تشوف الفرق.',
+  sys320:   EN?'New system (total 320)':'النظام الحديث (المجموع الكلي 320)',
+  sys410:   EN?'Old system (total 410)':'النظام القديم (المجموع الكلي 410)'
+};
+var D={
+  'تقدير — حاسبة مجموع ونسبة الثانوية العامة 2026':'Taqdeer — Thanaweya Amma total and percentage calculator 2026',
+  'حاسبة النسبة':'Calculator','عن الموقع':'About','الخصوصية':'Privacy',
+  'حاسبة مجموع ونسبة الثانوية العامة':'Thanaweya Amma total and percentage calculator',
+  'اكتب مجموعك واعرف نسبتك المئوية، وكمان اعرف تحتاج كام درجة عشان توصل لنسبة معينة.':'Enter your total to see your percentage, and how many marks you still need to reach a target percentage.',
+  'النظام':'System','مجموعك':'Your total','احسب النسبة':'Calculate the percentage',
+  'عايز نسبة معينة؟':'Targeting a percentage?','النسبة المطلوبة (%)':'Percentage you want (%)',
+  'كام درجة محتاج؟':'How many marks do you need?','إعلان':'Ad',
+  'إزاي بتتحسب النسبة؟':'How the percentage is worked out',
+  'النسبة المئوية = (مجموعك ÷ المجموع الكلي) × 100. المجموع الكلي في الثانوية العامة 2026 هو 320 درجة للنظام الحديث و410 للنظام القديم، والحد الأدنى للنجاح في النظام الحديث 160 درجة (50%) مع استيفاء شروط النجاح في كل مادة.':'Percentage = (your total ÷ the maximum total) × 100. For 2026 the maximum is 320 marks in the new system and 410 in the old one, and the pass mark in the new system is 160 marks (50%), provided you also meet the pass conditions in every subject.',
+  'مثال: 290 من 320 = 90.6%.':'Example: 290 out of 320 = 90.6%.',
+  'توزيع درجات النظام الحديث (علمي علوم)':'Mark distribution, new system (Science)',
+  'المادة':'Subject','الدرجة':'Marks','اللغة العربية':'Arabic','اللغة الأجنبية الأولى':'First foreign language',
+  'الأحياء':'Biology','الكيمياء':'Chemistry','الفيزياء':'Physics','المجموع':'Total',
+  'المصدر:':'Source:','الدستور، 28 يوليو 2026':'Al-Dostor, 28 July 2026',
+  '. توزيع الشعب الأخرى والنظام القديم راجعه من الإعلان الرسمي لوزارة التربية والتعليم. الحاسبة للتقدير ولا تحدد القبول بالكليات (تنسيق كل سنة مختلف). آخر مراجعة: 30 نوفمبر 2026.':'. Mark distribution for the other branches and the old system: check the Ministry of Education announcement. The calculator is for estimation and does not decide university admission (each year\'s cutoff differs). Last reviewed: 30 November 2026.',
+  'حاسبة مجموع ونسبة الثانوية العامة. تقديرات للتوضيح.':'Thanaweya Amma total and percentage calculator. Estimates for illustration.',
+  'سياسة الخصوصية':'Privacy policy'
+};
+function swap(){
+  var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){
+    if(!n.nodeValue||!n.nodeValue.trim())return NodeFilter.FILTER_REJECT;
+    var p=n.parentNode;if(!p||/SCRIPT|STYLE/.test(p.nodeName))return NodeFilter.FILTER_REJECT;
+    return D[n.nodeValue.trim()]?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT;}});
+  var n,list=[];while((n=w.nextNode()))list.push(n);
+  list.forEach(function(node){var k=node.nodeValue.trim();node.nodeValue=node.nodeValue.replace(k,D[k]);});
+  var t=document.querySelectorAll('option');t[0].textContent=T.sys320;t[1].textContent=T.sys410;
+  if(EN)document.title='Taqdeer — Thanaweya Amma total and percentage calculator 2026';
+  var sw=document.querySelector('.langsw');
+  if(EN){sw.textContent='عربي';sw.setAttribute('href','?lang=ar');sw.setAttribute('lang','ar');}
+}
+
 const $=id=>document.getElementById(id);const f=n=>n.toLocaleString('en-US',{maximumFractionDigits:2});
+function gapHTML(need){
+  var tot=+$('tot').value;
+  if(!tot) return '<div><span>'+T.gapNoTot+'</span></div>';
+  var d=Math.round((need-tot)*2)/2;
+  var label = d>0 ? T.gapShort : (d<0 ? T.gapOver : T.gapNone);
+  var val = d===0 ? '0 '+T.marks : f(Math.abs(d))+' '+T.marks;
+  return '<div><span>'+label+'</span><b>'+val+'</b><small style="display:block;opacity:.75">'+T.gapNote+'</small></div>';
+}
 $('go').onclick=()=>{const m=+$('sys').value,t=+$('tot').value||0;const bad=t>m;
-$('out').innerHTML=bad?`<div><span>المجموع أكبر من ${m}</span><b>راجع الرقم</b></div>`:`<div><span>النسبة المئوية</span><b>${f(t/m*100)}%</b></div><div><span>المتبقي للنهاية العظمى</span><b>${f(m-t)} درجة</b></div>`};
-$('go2').onclick=()=>{const m=+$('sys').value,p=+$('want').value||0;$('out2').innerHTML=`<div><span>المجموع المطلوب</span><b>${f(Math.ceil(m*p/100*2)/2)} من ${m}</b></div>`};
-$('sys').onchange=()=>{$('go').click();$('go2').click()};$('go').click();$('go2').click();</script></body></html>
+$('out').innerHTML=bad?`<div><span>${T.tooBig} ${m}</span><b>${T.checkIt}</b></div>`:`<div><span>${T.pct}</span><b>${f(t/m*100)}%</b></div><div><span>${T.left}</span><b>${f(m-t)} ${T.marks}</b></div>`};
+$('go2').onclick=()=>{const m=+$('sys').value,p=+$('want').value||0;const need=Math.ceil(m*p/100*2)/2;
+$('out2').innerHTML=`<div><span>${T.need}</span><b>${f(need)} ${T.of} ${m}</b></div>`+gapHTML(need)};
+$('sys').onchange=()=>{$('go').click();$('go2').click()};
+$('tot').addEventListener('input',()=>{$('go').click();$('go2').click()});
+swap();$('go').click();$('go2').click();</script></body></html>
